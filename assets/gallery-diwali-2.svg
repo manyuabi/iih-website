@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Diwali lamps placeholder</title>
+  <desc id="desc">Decorative placeholder image for Diwali lamps and celebration lights.</desc>
+  <rect width="800" height="600" fill="#f9fbf6"/>
+  <path d="M0 0h800v190H0z" fill="#3d73c7" opacity=".14"/>
+  <g fill="none" stroke="#f47c22" stroke-width="8">
+    <path d="M130 110c70 52 140 52 210 0s140-52 210 0 140 52 210 0"/>
+    <path d="M92 270c92 58 184 58 276 0s184-58 276 0"/>
+  </g>
+  <g>
+    <ellipse cx="250" cy="390" rx="92" ry="42" fill="#f47c22"/>
+    <path d="M250 290c42 48 42 85 0 112-42-27-42-64 0-112z" fill="#ffd271"/>
+    <ellipse cx="550" cy="390" rx="92" ry="42" fill="#05aa4f"/>
+    <path d="M550 290c42 48 42 85 0 112-42-27-42-64 0-112z" fill="#ffd271"/>
+  </g>
+  <text x="400" y="532" fill="#263238" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" text-anchor="middle">Festival Lights</text>
+</svg>

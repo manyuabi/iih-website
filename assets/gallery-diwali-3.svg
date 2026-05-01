@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Community celebration placeholder</title>
+  <desc id="desc">Decorative placeholder image for a community celebration photo.</desc>
+  <rect width="800" height="600" fill="#fffdfa"/>
+  <rect x="70" y="76" width="660" height="360" rx="8" fill="#f5f7f1" stroke="#d9e0d4" stroke-width="6"/>
+  <g fill="#05aa4f">
+    <circle cx="210" cy="250" r="52"/>
+    <circle cx="400" cy="220" r="60"/>
+    <circle cx="590" cy="250" r="52"/>
+  </g>
+  <g fill="#f47c22">
+    <path d="M138 386c18-82 126-82 144 0z"/>
+    <path d="M310 386c22-96 158-96 180 0z"/>
+    <path d="M518 386c18-82 126-82 144 0z"/>
+  </g>
+  <path d="M124 108h552" stroke="#3d73c7" stroke-width="12"/>
+  <text x="400" y="532" fill="#263238" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" text-anchor="middle">Community Gathering</text>
+</svg>

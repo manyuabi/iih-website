@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Diwali celebration placeholder</title>
+  <desc id="desc">Decorative placeholder image for a Diwali celebration gallery photo.</desc>
+  <rect width="800" height="600" fill="#fff8ef"/>
+  <rect x="0" y="390" width="800" height="210" fill="#f2e8d9"/>
+  <circle cx="400" cy="230" r="118" fill="#f47c22" opacity=".95"/>
+  <circle cx="400" cy="230" r="70" fill="#ffd271"/>
+  <path d="M230 408c62-52 278-52 340 0v42H230z" fill="#05aa4f"/>
+  <path d="M330 408c22-42 118-42 140 0z" fill="#3d73c7"/>
+  <g fill="#f47c22">
+    <circle cx="118" cy="112" r="18"/>
+    <circle cx="672" cy="126" r="16"/>
+    <circle cx="612" cy="330" r="12"/>
+    <circle cx="184" cy="310" r="12"/>
+  </g>
+  <text x="400" y="532" fill="#263238" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" text-anchor="middle">Diwali Celebration</text>
+</svg>
